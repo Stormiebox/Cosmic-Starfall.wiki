@@ -1,4 +1,4 @@
-<img width="1201" height="670" alt="thumbnail" src="https://github.com/user-attachments/assets/00c584dd-ed3d-455d-a6e8-cc9fa1b1e389" />
+<img width="1200" height="400" alt="GitHubWiki_CSF" src="https://github.com/user-attachments/assets/696982ec-636c-44ce-8999-7fac000bda40" />
 
 Welcome to the Cosmic-Starfall wiki!
 
